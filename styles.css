@@ -1,0 +1,154 @@
+body{
+    margin: 0px;
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image:url("banner.png");
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    color:rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    background-color: rgb(245, 236, 153);
+}
+.banner{
+    padding: 10px;
+}
+
+
+nav{
+    padding: 10px 20px;
+}
+nav a{
+    padding: 5px 15px;
+    text-decoration: none;
+    border-radius: 0px 10px 10px 10px;
+    transition: 0.5s;
+
+}
+
+nav a:hover{
+    color: rgb(250, 230, 163);
+    background-color: rgb(235, 201, 157);
+    border-radius: 0px 10px 10px 10px;
+    box-shadow: 3px 3px 3px
+    
+}
+section{
+    padding:120px 80px;
+    margin-top:60px;
+}
+section.home{
+    height: 800px;
+    padding: 100px ;
+    padding-top: 150px;
+    font-size: larger;
+    color:rgb(255, 255, 255);
+    box-shadow: inset;
+}
+.containerHome{
+    width: 50%;
+    margin-left: 10px;
+    padding-top: 25px;
+    
+}
+.project img {
+    height: 3000px;
+    width: 3000px;
+    background-color: #705b16;
+    box-shadow: 20px 20px;
+}
+img.gambar{
+    width: 100px;
+}
+.deskProject{
+    width: 60%;
+    margin: auto;
+    padding: 50px 20px;
+}
+section.about {
+   height: 400px;
+   background-color: #705b16;
+}
+.containerAbout{
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: #705b16;
+    color: rgb(255, 255, 255);
+    margin: auto;
+    padding: 50px 20px;
+    text-align: center;
+    & img{
+         width:200px;
+    }
+}
+section.profile{
+    height: 800px;
+    padding-top: 50px;
+    background-color: #705b16;
+}
+section.howto{
+    height: 300px;
+    padding-top: 100px;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #705b16;
+}
+.howto img{
+    height: 500px;
+    width:500px;
+}
+.caramembuat{
+    display: flex;
+    width: 60%;
+    padding: 50px 20px;
+}
+
+section.howto{
+    height: 800px;
+
+}
+.cardProfile{
+    background-color: rgb(241, 235, 145);
+    padding: 15px;
+    width:300px;
+    margin: auto;
+    text-align: center;
+}
+img{
+    width:100%;
+}
+.medsos{
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    height:40px;
+    padding-top:5px;
+}
+.medsos a{
+    text-decoration: none;
+    padding: 10px 10px;
+    font-size: 24px;
+
+}
+header img{
+    height: 100px;
+    justify-content: left;
+}
+header{
+    text-align: center;
+    box-shadow: 0px 0px 5px;
+    background-color: rgb(247, 241, 159);
+    width: 100%;
+    position: fixed;
+    display: flex;
+}
